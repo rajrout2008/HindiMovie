@@ -2,7 +2,7 @@
     "name": "All-in-One-Nuvio",
     "version": "1.0.0",
     "scrapers": [
-        {
+        
             {
                 "id": "vegamovies",
                 "name": "VegaMovies",
